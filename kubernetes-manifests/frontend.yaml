@@ -44,7 +44,7 @@ spec:
                 - ALL
             privileged: false
             readOnlyRootFilesystem: true
-          image: frontend
+          image: 643537035878.dkr.ecr.ap-south-1.amazonaws.com/custom-frontend:9a1c17320af9d4ad0ad86671ce6f2484d84a1d31
           ports:
           - containerPort: 8080
           readinessProbe:
